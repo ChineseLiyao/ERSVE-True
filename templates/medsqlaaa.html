@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>小明查询方案小组主页</title>
+        <link rel="stylesheet" href="/static/layui/css/layui.css"/>
+        <script src="/static/layui/layui.js"></script>
+    </head>
+    <body>
+        <div class="layui-container">
+                <h2>工作站文件管理</h2>
+                <button type="button" class="layui-btn layui-btn-primary" lay-on="alert">F###.txt</button>
+                <button type="button" class="layui-btn layui-btn-primary" lay-on="log22">log2.txt</button>
+                <button type="button" class="layui-btn layui-btn-primary" lay-on="log21">log3.txt</button>
+                <button type="button" class="layui-btn layui-btn-primary" lay-on="log6463">mail.txt</button>
+                <button type="button" class="layui-btn layui-btn-primary" lay-on="log6473">绝密信息千万不要打开.txt</button>
+                <script>
+                    layui.use(function(){
+                      var layer = layui.layer;
+                      var util = layui.util;
+                      // 批量事件
+                      util.on('lay-on', {
+                        alert: function(){
+                          layer.alert('气死我了这个EnTh\n管理员竟然写进注释\n这家伙怕不是脑子出问题了\n导致我们的数据泄露 还好我们的数据统一使用Base91编码');},
+                        log22: function(){
+                            layer.alert('日志\n8.6\n验证测试\n尝试使用UAAA检索自研验证漏洞\n未发现问题');},
+                        log21: function(){
+                            layer.alert('日志\n8.5\nEnTh\n早告诉过小明别用EnTh还用\n现在知道了吧 服务器被PVP大佬攻破了吧');},
+                        log6463: function(){
+                            layer.alert('我们最近研发了一个好东东非常厉害，使用它可以短时间过载医疗标准端口132你们要不看看');}
+                        ,log6473: function(){
+                            layer.alert('"rVLdUdGZ" 58');}
+                        ,})})
+                </script>
+    </body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心脏起搏器远程终端</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .header {
+            background-color: #007bff;
+            color: #ffffff;
+            padding: 10px 20px;
+            text-align: center;
+        }
+        .content {
+            padding: 20px;
+            margin-top: 20px;
+        }
+        .pacemaker-box {
+            margin-bottom: 20px;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .pacemaker-title {
+            font-size: 24px;
+            color: #007bff;
+            margin-bottom: 10px;
+        }
+        .pacemaker-status {
+            margin-bottom: 10px;
+        }
+        .pacemaker-button {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .pacemaker-button:hover {
+            background-color: #0056b3;
+        }
+        .mode-select {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>心脏起搏器远程终端</h1>
+        <p>监控和管理您的心脏起搏器</p>
+    </div>
+    <div class="content">
+        <div class="pacemaker-box">
+            <h2 class="pacemaker-title">起搏器状态</h2>
+            <p class="pacemaker-status">电池电量：95%</p>
+            <p class="pacemaker-status">工作模式：自动</p>
+            <button class="pacemaker-button">启动起搏器</button>
+            <button class="pacemaker-button">停止起搏器</button>
+        </div>
+        <div class="pacemaker-box">
+            <h2 class="pacemaker-title">设置</h2>
+            <label for="mode-select">选择工作模式：</label>
+            <select id="mode-select" class="mode-select">
+                <option value="自动">自动</option>
+                <option value="循环">循环</option>
+            </select>
+            <button class="pacemaker-button" onclick="changeMode()">修改工作模式</button>
+            <button class="pacemaker-button">查看历史数据</button>
+        </div>
+    </div>
+    <script>
+        function changeMode() { 
+            window.location.href = "/NPTP/NPTP/NPTP/NPTP";
+        }
+    </script>
+</body>
+</html>
